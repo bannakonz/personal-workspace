@@ -1,0 +1,533 @@
+{
+  "jobs": [
+    [
+      "Tata Consultancy Services (Thailand) Limited",
+      "JUN 2026 — PRESENT",
+      "มิถุนายน 2026 — ปัจจุบัน",
+      "Software Engineer",
+      "ttb Bank · Investment Services",
+      "ttb Bank · ระบบบริการด้านการลงทุน",
+      [
+        [
+          "ttb touch — Investment Services",
+          "ttb touch — บริการด้านการลงทุน",
+          [
+            [
+              "Revamped investment service interfaces using Next.js, React and TypeScript within a mobile banking WebView.",
+              "ปรับปรุงหน้าตาและประสบการณ์ใช้งานระบบลงทุนบน ttb touch ด้วย Next.js, React และ TypeScript ภายใน Mobile WebView"
+            ],
+            [
+              "Enhanced dividend fund and DCA features through REST API integration.",
+              "พัฒนาฟีเจอร์กองทุนปันผลและการลงทุนแบบ DCA พร้อมเชื่อมต่อ REST API"
+            ],
+            [
+              "Implemented fund history interfaces and API-driven investment information (verify before publishing).",
+              "พัฒนาหน้าแสดงประวัติกองทุนและข้อมูลการลงทุนจาก API (ตรวจสอบก่อนเผยแพร่)"
+            ],
+            [
+              "Collaborated with backend developers, business analysts and QA engineers.",
+              "ทำงานร่วมกับทีม Backend, Business Analyst และ QA เพื่อส่งมอบฟีเจอร์และแก้ไขปัญหา"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Odd-e Thailand Co., Ltd.",
+      "JUN 2025 — MAY 2026",
+      "มิถุนายน 2025 — พฤษภาคม 2026",
+      "Frontend Developer",
+      "ttb Bank · Enterprise Banking",
+      "ttb Bank · ระบบงานสำหรับพนักงานธนาคาร",
+      [
+        [
+          "Account Closure System",
+          "ระบบปิดบัญชีธนาคาร",
+          [
+            [
+              "Built branch-staff account closure workflows including eligibility, payout and summary.",
+              "ร่วมพัฒนาระบบปิดบัญชีสำหรับพนักงานสาขา ตั้งแต่ตรวจสอบเงื่อนไขบัญชี เลือกวิธีรับเงิน ไปจนถึงสรุปรายการ"
+            ],
+            [
+              "Developed transaction identification, consent, confirmation and success flows.",
+              "พัฒนาหน้าจอระบุรายการ ให้ความยินยอม ยืนยันข้อมูล และแสดงผลสำเร็จ"
+            ],
+            [
+              "Integrated identity verification micro-frontends for chip ID, passport and face recognition.",
+              "เชื่อมต่อ Micro Frontend สำหรับตรวจสอบตัวตนด้วยชิปบัตร หนังสือเดินทาง และการจดจำใบหน้า"
+            ],
+            [
+              "Implemented cash, internal transfer, BAHTNET and cashier cheque payout options and passbook status forms.",
+              "พัฒนาตัวเลือกเงินสด โอนภายในธนาคาร BAHTNET แคชเชียร์เช็ค และสถานะสมุดบัญชี"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "TBN Corporation Public Company Limited",
+      "JUN 2022 — MAY 2025",
+      "มิถุนายน 2022 — พฤษภาคม 2025",
+      "Frontend Developer",
+      "Insurance · Automotive · Banking",
+      "ประกันภัย · ยานยนต์ · ธนาคาร",
+      [
+        [
+          "MSIG Website",
+          "MSIG — เว็บไซต์ประกันภัย",
+          [
+            [
+              "Built reusable Next.js and Chakra UI components from Figma with Storybook.",
+              "พัฒนา Component จาก Figma ด้วย Next.js และ Chakra UI ดูแลความสม่ำเสมอผ่าน Storybook"
+            ],
+            [
+              "Integrated API-driven product content and detail modals.",
+              "เชื่อม API ข้อมูลผลิตภัณฑ์ประกันภัยและรายละเอียดผ่าน Modal"
+            ]
+          ]
+        ],
+        [
+          "Motor & Travel Insurance / Online Claim",
+          "ระบบเคลมประกันรถยนต์และการเดินทาง",
+          [
+            [
+              "Developed online claim workflows with Next.js, TypeScript, React Hook Form and Joi, including conditional documents.",
+              "พัฒนาระบบแจ้งเคลมออนไลน์ด้วย Next.js, TypeScript, React Hook Form และ Joi รองรับเงื่อนไขเอกสาร"
+            ],
+            [
+              "Integrated OCR and bank account autofill.",
+              "นำ OCR มาช่วยอ่านเอกสารและกรอกข้อมูลบัญชีธนาคารอัตโนมัติ"
+            ],
+            [
+              "Implemented API payload encryption/decryption with libsodium.",
+              "ใช้ libsodium เข้ารหัสและถอดรหัสข้อมูลสำคัญผ่าน API"
+            ],
+            [
+              "Managed async request states, draft saving, confirmation, document preview and pagination.",
+              "จัดการ Loading, Success และ Error ของ API บันทึกแบบร่าง ยืนยันเคลม ดูตัวอย่างเอกสาร และแบ่งหน้าข้อมูล"
+            ]
+          ]
+        ],
+        [
+          "SUB A CAR Website",
+          "SUB A CAR — เว็บไซต์ค้นหารถ",
+          [
+            [
+              "Developed responsive vehicle search, dependent multi-select filters, API options and URL query synchronization.",
+              "พัฒนาหน้าค้นหารถแบบ Responsive ตัวกรองหลายค่า ตัวเลือกสัมพันธ์กันจาก API และเก็บเงื่อนไขใน URL"
+            ]
+          ]
+        ],
+        [
+          "Roddonjai.com — ttb Bank",
+          "Roddonjai.com — เว็บไซต์ยานยนต์ของ ttb",
+          [
+            [
+              "Resolved defects and improved responsive cross-browser UI.",
+              "แก้ไขข้อผิดพลาดและปรับปรุง UI รองรับหลายหน้าจอและเบราว์เซอร์"
+            ],
+            [
+              "Collaborated with designers and integrated Google Tag Manager.",
+              "ทำงานร่วมกับนักออกแบบและเชื่อม Google Tag Manager"
+            ]
+          ]
+        ],
+        [
+          "SUB A CAR Mobile",
+          "SUB A CAR — Mobile Application",
+          [
+            [
+              "Developed Flutter registration for Thai and foreign customers, notifications and payment history.",
+              "พัฒนา Flutter สำหรับสมัครสมาชิกชาวไทยและต่างชาติ การแจ้งเตือน และประวัติการชำระเงิน"
+            ]
+          ]
+        ],
+        [
+          "Thai Life Insurance Mobile",
+          "ไทยประกันชีวิต — Mobile Application",
+          [
+            [
+              "Resolved PIN verification defects and integrated personalized banner APIs in React Native.",
+              "แก้ไขการตรวจสอบ PIN และเชื่อม API สำหรับ Banner ใน React Native"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Touch Technology Co., Ltd.",
+      "OCT 2021 — MAY 2022",
+      "ตุลาคม 2021 — พฤษภาคม 2022",
+      "Frontend Developer",
+      "Healthcare · Administration",
+      "ระบบสุขภาพ · ระบบจัดการข้อมูล",
+      [
+        [
+          "Web Applications",
+          "เว็บแอปพลิเคชันและระบบจัดการข้อมูล",
+          [
+            [
+              "Improved React interfaces for ATK monitoring and election administration.",
+              "ปรับปรุงหน้าจอ React สำหรับติดตามข้อมูล ATK และจัดการข้อมูลการเลือกตั้ง"
+            ],
+            [
+              "Implemented search, filtering and report exports.",
+              "พัฒนาฟังก์ชันค้นหา กรองข้อมูล และส่งออกรายงาน"
+            ],
+            [
+              "Trained interns on Git and GitLab collaboration.",
+              "ถ่ายทอดพื้นฐาน Git, GitLab และการจัดการ Source Code ร่วมกันให้นักศึกษาฝึกงาน"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Revones Co., Ltd.",
+      "OCT 2020 — SEP 2021",
+      "ตุลาคม 2020 — กันยายน 2021",
+      "Frontend Developer",
+      "Healthcare · Dental Clinic Management",
+      "ระบบบริหารจัดการคลินิกทันตกรรม",
+      [
+        [
+          "Dental Clinic System",
+          "ระบบจัดการคลินิกทันตกรรม",
+          [
+            [
+              "Developed Angular applications for dental treatment, medical inventory and appointment requests.",
+              "พัฒนาเว็บ Angular จัดการข้อมูลการรักษา คลังเวชภัณฑ์ และการขอนัดหมาย"
+            ],
+            [
+              "Implemented Excel-based sales reporting.",
+              "พัฒนารายงานยอดขายส่งออกเป็นไฟล์ Excel"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "skills": [
+    [
+      "Languages",
+      "ภาษาโปรแกรมและเว็บ",
+      [
+        [
+          "JavaScript",
+          4
+        ],
+        [
+          "TypeScript",
+          4
+        ],
+        [
+          "Go",
+          2
+        ],
+        [
+          "HTML5",
+          4
+        ],
+        [
+          "CSS3",
+          4
+        ]
+      ]
+    ],
+    [
+      "Frontend",
+      "การพัฒนา Frontend",
+      [
+        [
+          "React",
+          4
+        ],
+        [
+          "Next.js",
+          4
+        ],
+        [
+          "Angular",
+          3
+        ],
+        [
+          "Tailwind CSS",
+          4
+        ],
+        [
+          "Chakra UI",
+          3
+        ],
+        [
+          "Material UI",
+          3
+        ],
+        [
+          "Ant Design",
+          3
+        ],
+        [
+          "React Hook Form",
+          4
+        ],
+        [
+          "Zustand",
+          3
+        ],
+        [
+          "TanStack Query",
+          3
+        ]
+      ]
+    ],
+    [
+      "Backend & Database",
+      "Backend และฐานข้อมูล",
+      [
+        [
+          "Gin",
+          2
+        ],
+        [
+          "RESTful APIs",
+          3
+        ],
+        [
+          "PostgreSQL",
+          3
+        ],
+        [
+          "GORM",
+          2
+        ],
+        [
+          "JWT",
+          3
+        ],
+        [
+          "Casbin / RBAC",
+          2
+        ]
+      ]
+    ],
+    [
+      "Mobile",
+      "Mobile Application",
+      [
+        [
+          "React Native",
+          2
+        ],
+        [
+          "Flutter",
+          2
+        ]
+      ]
+    ],
+    [
+      "Testing & UI Development",
+      "การทดสอบและพัฒนา UI",
+      [
+        [
+          "Vitest",
+          3
+        ],
+        [
+          "React Testing Library",
+          3
+        ],
+        [
+          "Storybook",
+          3
+        ]
+      ]
+    ],
+    [
+      "Tools & Delivery",
+      "เครื่องมือและการส่งมอบงาน",
+      [
+        [
+          "Git",
+          4
+        ],
+        [
+          "Docker",
+          3
+        ],
+        [
+          "Postman",
+          4
+        ],
+        [
+          "Figma",
+          3
+        ],
+        [
+          "Railway",
+          2
+        ],
+        [
+          "Jira",
+          3
+        ],
+        [
+          "Vite",
+          3
+        ]
+      ]
+    ]
+  ],
+  "projects": [
+    [
+      "ttb touch — Investment Services",
+      "ttb touch — บริการด้านการลงทุน",
+      [
+        [
+          "Revamped investment service interfaces using Next.js, React and TypeScript within a mobile banking WebView.",
+          "ปรับปรุงหน้าตาและประสบการณ์ใช้งานระบบลงทุนบน ttb touch ด้วย Next.js, React และ TypeScript ภายใน Mobile WebView"
+        ],
+        [
+          "Enhanced dividend fund and DCA features through REST API integration.",
+          "พัฒนาฟีเจอร์กองทุนปันผลและการลงทุนแบบ DCA พร้อมเชื่อมต่อ REST API"
+        ],
+        [
+          "Implemented fund history interfaces and API-driven investment information (verify before publishing).",
+          "พัฒนาหน้าแสดงประวัติกองทุนและข้อมูลการลงทุนจาก API (ตรวจสอบก่อนเผยแพร่)"
+        ],
+        [
+          "Collaborated with backend developers, business analysts and QA engineers.",
+          "ทำงานร่วมกับทีม Backend, Business Analyst และ QA เพื่อส่งมอบฟีเจอร์และแก้ไขปัญหา"
+        ]
+      ]
+    ],
+    [
+      "Account Closure System",
+      "ระบบปิดบัญชีธนาคาร",
+      [
+        [
+          "Built branch-staff account closure workflows including eligibility, payout and summary.",
+          "ร่วมพัฒนาระบบปิดบัญชีสำหรับพนักงานสาขา ตั้งแต่ตรวจสอบเงื่อนไขบัญชี เลือกวิธีรับเงิน ไปจนถึงสรุปรายการ"
+        ],
+        [
+          "Developed transaction identification, consent, confirmation and success flows.",
+          "พัฒนาหน้าจอระบุรายการ ให้ความยินยอม ยืนยันข้อมูล และแสดงผลสำเร็จ"
+        ],
+        [
+          "Integrated identity verification micro-frontends for chip ID, passport and face recognition.",
+          "เชื่อมต่อ Micro Frontend สำหรับตรวจสอบตัวตนด้วยชิปบัตร หนังสือเดินทาง และการจดจำใบหน้า"
+        ],
+        [
+          "Implemented cash, internal transfer, BAHTNET and cashier cheque payout options and passbook status forms.",
+          "พัฒนาตัวเลือกเงินสด โอนภายในธนาคาร BAHTNET แคชเชียร์เช็ค และสถานะสมุดบัญชี"
+        ]
+      ]
+    ],
+    [
+      "Motor & Travel Insurance / Online Claim",
+      "ระบบเคลมประกันรถยนต์และการเดินทาง",
+      [
+        [
+          "Developed online claim workflows with Next.js, TypeScript, React Hook Form and Joi, including conditional documents.",
+          "พัฒนาระบบแจ้งเคลมออนไลน์ด้วย Next.js, TypeScript, React Hook Form และ Joi รองรับเงื่อนไขเอกสาร"
+        ],
+        [
+          "Integrated OCR and bank account autofill.",
+          "นำ OCR มาช่วยอ่านเอกสารและกรอกข้อมูลบัญชีธนาคารอัตโนมัติ"
+        ],
+        [
+          "Implemented API payload encryption/decryption with libsodium.",
+          "ใช้ libsodium เข้ารหัสและถอดรหัสข้อมูลสำคัญผ่าน API"
+        ],
+        [
+          "Managed async request states, draft saving, confirmation, document preview and pagination.",
+          "จัดการ Loading, Success และ Error ของ API บันทึกแบบร่าง ยืนยันเคลม ดูตัวอย่างเอกสาร และแบ่งหน้าข้อมูล"
+        ]
+      ]
+    ],
+    [
+      "MSIG Website",
+      "MSIG — เว็บไซต์ประกันภัย",
+      [
+        [
+          "Built reusable Next.js and Chakra UI components from Figma with Storybook.",
+          "พัฒนา Component จาก Figma ด้วย Next.js และ Chakra UI ดูแลความสม่ำเสมอผ่าน Storybook"
+        ],
+        [
+          "Integrated API-driven product content and detail modals.",
+          "เชื่อม API ข้อมูลผลิตภัณฑ์ประกันภัยและรายละเอียดผ่าน Modal"
+        ]
+      ]
+    ],
+    [
+      "SUB A CAR — Web & Mobile",
+      "SUB A CAR — Web & Mobile",
+      [
+        [
+          "Developed responsive vehicle search, dependent multi-select filters, API options and URL query synchronization.",
+          "พัฒนาหน้าค้นหารถแบบ Responsive ตัวกรองหลายค่า ตัวเลือกสัมพันธ์กันจาก API และเก็บเงื่อนไขใน URL"
+        ],
+        [
+          "Developed Flutter registration for Thai and foreign customers, notifications and payment history.",
+          "พัฒนา Flutter สำหรับสมัครสมาชิกชาวไทยและต่างชาติ การแจ้งเตือน และประวัติการชำระเงิน"
+        ]
+      ]
+    ],
+    [
+      "Roddonjai.com — ttb Bank",
+      "Roddonjai.com — เว็บไซต์ยานยนต์ของ ttb",
+      [
+        [
+          "Resolved defects and improved responsive cross-browser UI.",
+          "แก้ไขข้อผิดพลาดและปรับปรุง UI รองรับหลายหน้าจอและเบราว์เซอร์"
+        ],
+        [
+          "Collaborated with designers and integrated Google Tag Manager.",
+          "ทำงานร่วมกับนักออกแบบและเชื่อม Google Tag Manager"
+        ]
+      ]
+    ],
+    [
+      "Thai Life Insurance Mobile",
+      "ไทยประกันชีวิต — Mobile Application",
+      [
+        [
+          "Resolved PIN verification defects and integrated personalized banner APIs in React Native.",
+          "แก้ไขการตรวจสอบ PIN และเชื่อม API สำหรับ Banner ใน React Native"
+        ]
+      ]
+    ],
+    [
+      "Go RESTful API",
+      "Go RESTful API",
+      [
+        [
+          "Developed CRUD APIs for users, articles and categories with search, pagination and uploads.",
+          "พัฒนา REST API จัดการผู้ใช้งาน บทความ และหมวดหมู่ รองรับ CRUD การค้นหา แบ่งหน้า และอัปโหลดไฟล์"
+        ],
+        [
+          "Implemented JWT, Casbin RBAC, GORM and migrations.",
+          "สร้างระบบยืนยันตัวตน JWT กำหนดสิทธิ์ด้วย Casbin และจัดการฐานข้อมูลด้วย GORM พร้อม Migration"
+        ],
+        [
+          "Built management UI, Docker support and Railway deployment.",
+          "สร้างหน้าเว็บจัดการข้อมูล ตั้งค่า Docker และ Deploy บน Railway"
+        ]
+      ]
+    ]
+  ],
+  "summary": [
+    "Software Engineer with 6+ years of experience building enterprise web applications across banking, insurance, automotive and healthcare. Specialized in React, Next.js and TypeScript with complex workflows, micro-frontends and hands-on Go backend development.",
+    "ผมเป็น Software Engineer ที่มีประสบการณ์กว่า 6 ปีในการพัฒนาเว็บแอปพลิเคชันสำหรับองค์กร ทั้งธนาคาร ประกันภัย ยานยนต์ และสุขภาพ ถนัด Frontend ด้วย React, Next.js และ TypeScript โดยเฉพาะระบบที่มีกระบวนการซับซ้อน การเชื่อมต่อ API และ Micro Frontend พร้อมต่อยอด Backend ด้วย Go เพื่อเข้าใจการพัฒนาซอฟต์แวร์ได้ครอบคลุมยิ่งขึ้น"
+  ],
+  "education": [
+    "Bachelor of Engineering · Computer Engineering · Suranaree University of Technology",
+    "วิศวกรรมศาสตรบัณฑิต สาขาวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยเทคโนโลยีสุรนารี"
+  ],
+  "links": {
+    "email": "bannakon10@gmail.com",
+    "github": "https://github.com/bannakonz",
+    "linkedin": "https://www.linkedin.com/in/bannakon",
+    "repo": "https://github.com/bannakonz/go-restful-api",
+    "demo": "https://go-restful-api-production.up.railway.app/ui/"
+  }
+}

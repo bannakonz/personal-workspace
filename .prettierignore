@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+pnpm-lock.yaml
+next-env.d.ts
+coverage
+# Preserve the frozen handoff documents verbatim.
+docs/
+prototype/
+AGENTS.md
+CODEX_START_PROMPT.md
+DESIGN_DECISIONS.md
+PROJECT_CONTEXT.md
+START_CODEX_TH.md

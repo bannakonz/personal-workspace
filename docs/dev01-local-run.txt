@@ -1,0 +1,160 @@
+
+> personal-workspace@0.1.0 check /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm verify:export
+
+
+> personal-workspace@0.1.0 format:check /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> personal-workspace@0.1.0 lint /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> eslint . --max-warnings=0
+
+
+> personal-workspace@0.1.0 typecheck /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> personal-workspace@0.1.0 test /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> node --disable-warning=ExperimentalWarning --experimental-strip-types --test tests/unit/*.test.mjs
+
+TAP version 13
+# Subtest: exactly 12 unique canonical paths
+ok 1 - exactly 12 unique canonical paths
+  ---
+  duration_ms: 0.502875
+  type: 'test'
+  ...
+# Subtest: English and Thai homes have no extra segment
+ok 2 - English and Thai homes have no extra segment
+  ---
+  duration_ms: 0.08175
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: home
+ok 3 - alternate language round trip: home
+  ---
+  duration_ms: 0.443084
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: experience
+ok 4 - alternate language round trip: experience
+  ---
+  duration_ms: 0.085917
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: skills
+ok 5 - alternate language round trip: skills
+  ---
+  duration_ms: 0.046625
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: projects
+ok 6 - alternate language round trip: projects
+  ---
+  duration_ms: 0.038375
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: resume
+ok 7 - alternate language round trip: resume
+  ---
+  duration_ms: 0.075375
+  type: 'test'
+  ...
+# Subtest: alternate language round trip: contact
+ok 8 - alternate language round trip: contact
+  ---
+  duration_ms: 0.067917
+  type: 'test'
+  ...
+# Subtest: unknown paths are not reinterpreted as valid locales
+ok 9 - unknown paths are not reinterpreted as valid locales
+  ---
+  duration_ms: 0.197542
+  type: 'test'
+  ...
+# Subtest: optional trailing slash normalization
+ok 10 - optional trailing slash normalization
+  ---
+  duration_ms: 0.23475
+  type: 'test'
+  ...
+# Subtest: local export server maps extensionless paths and returns HTTP 404
+ok 11 - local export server maps extensionless paths and returns HTTP 404
+  ---
+  duration_ms: 19.232334
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.044209
+
+> personal-workspace@0.1.0 build /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 14ms
+- Experiments (use with caution):
+  ✓ globalNotFound
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 200ms
+  Running TypeScript ...
+  Finished TypeScript in 499ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/16) ...
+  Generating static pages using 9 workers (4/16) 
+  Generating static pages using 9 workers (8/16) 
+  Generating static pages using 9 workers (12/16) 
+✓ Generating static pages using 9 workers (16/16) in 149ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /contact
+├ ○ /experience
+├ ○ /projects
+├ ○ /resume
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /skills
+├ ○ /th
+├ ○ /th/contact
+├ ○ /th/experience
+├ ○ /th/projects
+├ ○ /th/resume
+└ ○ /th/skills
+
+
+○  (Static)  prerendered as static content
+
+
+> personal-workspace@0.1.0 verify:export /Users/bannakon/Documents/Codex/2026-11-29/chatgpt-conversation-6b0ab7ae-2e40-83ec-b589/outputs/personal-workspace
+> node --disable-warning=ExperimentalWarning --experimental-strip-types scripts/verify-export.mjs
+
+PASS / — lang=en, navigation, assets, metadata
+PASS /experience — lang=en, navigation, assets, metadata
+PASS /skills — lang=en, navigation, assets, metadata
+PASS /projects — lang=en, navigation, assets, metadata
+PASS /resume — lang=en, navigation, assets, metadata
+PASS /contact — lang=en, navigation, assets, metadata
+PASS /th — lang=th, navigation, assets, metadata
+PASS /th/experience — lang=th, navigation, assets, metadata
+PASS /th/skills — lang=th, navigation, assets, metadata
+PASS /th/projects — lang=th, navigation, assets, metadata
+PASS /th/resume — lang=th, navigation, assets, metadata
+PASS /th/contact — lang=th, navigation, assets, metadata
+PASS /missing-dev01 — HTTP 404
+PASS /th/missing-dev01 — HTTP 404
+PASS robots and sitemap; static HTTP smoke check complete.
