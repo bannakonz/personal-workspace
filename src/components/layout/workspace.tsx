@@ -323,9 +323,6 @@ export function Workspace({ locale, children }: { locale: Locale; children: Reac
               >
                 <i style={{ width: progress + '%' }} />
               </div>
-              <div className="mobile-profile">
-                <Profile th={th} />
-              </div>
               <main id="content" className="page-body" tabIndex={-1}>
                 {children}
               </main>

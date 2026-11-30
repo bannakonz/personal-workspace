@@ -9,25 +9,29 @@ import type { Locale, Section } from '@/types/route.types';
 type Props = { locale: Locale; section: Section };
 function JobList({ locale }: { locale: Locale }) {
   return (
-    <div className="timeline">
+    <ol className="career-timeline">
       {data.jobs.map((j) => (
-        <article className="panel job" key={j.company}>
-          <small>{j.dates[locale]}</small>
-          <h2>{j.company}</h2>
-          <p className="role">{j.role}</p>
-          {j.work.map((w) => (
-            <div key={w.title.en}>
-              <h3>{w.title[locale]}</h3>
-              <ul className="contributions">
-                {w.details.map((d) => (
-                  <li key={d.en}>{d[locale]}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </article>
+        <li className="career-entry" key={j.company}>
+          <p className="career-date">{j.dates[locale]}</p>
+          <article className="career-content">
+            <header>
+              <h2>{j.company}</h2>
+              <p className="role">{j.role}</p>
+            </header>
+            {j.work.map((w) => (
+              <section className="career-work" key={w.title.en}>
+                <h3>{w.title[locale]}</h3>
+                <ul className="contributions">
+                  {w.details.map((d) => (
+                    <li key={d.en}>{d[locale]}</li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </article>
+        </li>
       ))}
-    </div>
+    </ol>
   );
 }
 function Project({
@@ -125,12 +129,6 @@ export function PortfolioPage({ locale, section }: Props) {
                 {t('Bannakon.', 'ผม Bannakon.')}
               </h1>
               <b>Software Engineer</b>
-              <p>
-                {t(
-                  'Building reliable software and meaningful digital experiences.',
-                  'กว่า 6 ปีบนเส้นทางนักพัฒนาซอฟต์แวร์ ผมสนใจเทคโนโลยี คุณภาพของโค้ด และประสบการณ์ที่ดีของผู้ใช้งาน',
-                )}
-              </p>
               <div className="actions">
                 <Link className="button primary" href={path('experience')}>
                   {t('View experience', 'รู้จักผมให้มากขึ้น')} <span>→</span>
@@ -138,6 +136,14 @@ export function PortfolioPage({ locale, section }: Props) {
                 <Link className="button" href={path('resume')}>
                   {t('Résumé', 'เรซูเม่')}
                 </Link>
+              </div>
+              <div className="core-stack" aria-label={t('Core stack', 'ทักษะหลัก')}>
+                <small>{t('CORE STACK', 'ทักษะหลัก')}</small>
+                <ul>
+                  {['React', 'Next.js', 'TypeScript', 'Go'].map((skill) => (
+                    <li key={skill}>{skill}</li>
+                  ))}
+                </ul>
               </div>
             </section>
             {tiles.map(([s, label, title, caption]) => (
@@ -150,11 +156,21 @@ export function PortfolioPage({ locale, section }: Props) {
           </div>
           <section className="panel">
             <h2>{t('Engineering with purpose.', 'มากกว่าการเขียนโค้ด')}</h2>
-            <p>{data.summary[locale]}</p>
+            <p>
+              {t(
+                'Software Engineer with 6+ years of experience building enterprise web applications, specializing in React, Next.js and TypeScript with complex workflows, micro-frontends and hands-on Go backend development.',
+                'ผมเป็น Software Engineer ที่มีประสบการณ์กว่า 6 ปีในการพัฒนาเว็บแอปพลิเคชันสำหรับองค์กร ถนัด React, Next.js และ TypeScript โดยเฉพาะระบบที่มีกระบวนการซับซ้อน Micro Frontend และต่อยอด Backend ด้วย Go',
+              )}
+            </p>
           </section>
-          <section className="panel">
-            <h2>{t('Education', 'การศึกษา')}</h2>
-            <p>{data.education[locale]}</p>
+          <section className="panel business-domains">
+            <h2>{t('Business domains', 'กลุ่มธุรกิจที่มีประสบการณ์')}</h2>
+            <p>
+              {t(
+                'Banking · Insurance · Automotive · Healthcare',
+                'ธนาคาร · ประกันภัย · ยานยนต์ · สุขภาพ',
+              )}
+            </p>
           </section>
         </>
       ) : (
