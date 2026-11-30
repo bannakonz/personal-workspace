@@ -241,7 +241,9 @@ export function Workspace({ locale, children }: { locale: Locale; children: Reac
       href={routeFor(locale, s)}
       aria-current={section === s ? 'page' : undefined}
       onClick={() => {
-        if (more.current) more.current.open = false;
+        requestAnimationFrame(() => {
+          if (more.current) more.current.open = false;
+        });
       }}
     >
       <Icon name={s} />
@@ -348,9 +350,6 @@ export function Workspace({ locale, children }: { locale: Locale; children: Reac
         <details
           ref={more}
           className={['skills', 'resume', 'contact'].includes(section) ? 'child-active' : ''}
-          onBlur={(e) => {
-            if (!e.currentTarget.contains(e.relatedTarget)) e.currentTarget.open = false;
-          }}
           onKeyDown={(e) => {
             if (e.key === 'Escape' && more.current) {
               more.current.open = false;
