@@ -133,9 +133,14 @@ export function PortfolioPage({ locale, section }: Props) {
                 <Link className="button primary" href={path('experience')}>
                   {t('View experience', 'รู้จักผมให้มากขึ้น')} <span>→</span>
                 </Link>
-                <Link className="button" href={path('resume')}>
-                  {t('Résumé', 'เรซูเม่')}
-                </Link>
+                <a
+                  className="button"
+                  href="/documents/Bannakon-Phangatunat-Resume.pdf"
+                  download="Bannakon-Phangatunat-Resume.pdf"
+                >
+                  <Icon name="download" />
+                  {t('Download résumé', 'ดาวน์โหลดเรซูเม่')}
+                </a>
               </div>
               <div className="core-stack" aria-label={t('Core stack', 'ทักษะหลัก')}>
                 <small>{t('CORE STACK', 'ทักษะหลัก')}</small>

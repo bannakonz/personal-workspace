@@ -706,7 +706,7 @@ p {
   content: '';
   position: absolute;
   top: 16px;
-  bottom: 0;
+  bottom: -16px;
   left: calc(var(--career-date-width) + 12px);
   width: 2px;
   background: linear-gradient(
@@ -725,10 +725,10 @@ p {
 }
 @keyframes career-flow-up {
   from {
-    background-position: 0 100%;
+    background-position: 0 -120%;
   }
   to {
-    background-position: 0 -120%;
+    background-position: 0 100%;
   }
 }
 .career-entry:last-child {
@@ -1074,6 +1074,7 @@ dialog::backdrop {
   }
   .career-entry:first-child::after {
     top: 39px;
+    bottom: -39px;
     left: 6px;
   }
   .career-date,
